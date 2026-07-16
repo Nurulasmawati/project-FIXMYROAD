@@ -1,0 +1,2 @@
+const { chromium } = require('playwright');
+(async()=>{const b=await chromium.launch({headless:true,executablePath:'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe'});const p=await b.newPage();p.on('console',m=>console.log('console',m.text()));p.on('pageerror',e=>console.log('pageerror',e.message));const r=await p.goto('http://127.0.0.1:8000/',{waitUntil:'domcontentloaded'});await p.waitForTimeout(5000);console.log('status',r.status(),'url',p.url(),'html',(await p.locator('body').innerHTML()).slice(0,500));await b.close()})()

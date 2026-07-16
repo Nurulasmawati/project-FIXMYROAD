@@ -1,0 +1,170 @@
+{
+  "input": "D:\\FIXMYROAD\\Laporan_Project_FixMyRoad_IMRAD_20-25_Halaman.docx",
+  "fonts_by_char_count": {
+    "Times New Roman": 25161
+  },
+  "direct_run_formatting_runs": 422,
+  "direct_paragraph_formatting_paragraphs": 365,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 1,
+      "text": "LAPORAN PROYEK / ARTIKEL JURNAL FORMAT IMRAD",
+      "style": "Normal"
+    },
+    {
+      "para_index": 7,
+      "text": "[NAMA PENULIS / MAHASISWA]\u00b9, [NAMA PEMBIMBING / CO-AUTHOR]\u00b2",
+      "style": "Normal"
+    },
+    {
+      "para_index": 12,
+      "text": "Kata Kunci: pelaporan jalan rusak; Vue.js; Node.js; REST API; black box testing",
+      "style": "Normal"
+    },
+    {
+      "para_index": 16,
+      "text": "Keywords: road damage reporting; Vue.js; Node.js; REST API; black-box testing",
+      "style": "Normal"
+    },
+    {
+      "para_index": 196,
+      "text": "Aktor",
+      "style": "Normal"
+    },
+    {
+      "para_index": 197,
+      "text": "Kebutuhan Utama",
+      "style": "Normal"
+    },
+    {
+      "para_index": 198,
+      "text": "Keluaran Sistem",
+      "style": "Normal"
+    },
+    {
+      "para_index": 208,
+      "text": "Kondisi Awal",
+      "style": "Normal"
+    },
+    {
+      "para_index": 209,
+      "text": "Intervensi Sistem",
+      "style": "Normal"
+    },
+    {
+      "para_index": 210,
+      "text": "Hasil yang Diharapkan",
+      "style": "Normal"
+    },
+    {
+      "para_index": 226,
+      "text": "Tahap",
+      "style": "Normal"
+    },
+    {
+      "para_index": 227,
+      "text": "Kegiatan",
+      "style": "Normal"
+    },
+    {
+      "para_index": 228,
+      "text": "Keluaran",
+      "style": "Normal"
+    },
+    {
+      "para_index": 244,
+      "text": "Kode",
+      "style": "Normal"
+    },
+    {
+      "para_index": 245,
+      "text": "Aktor",
+      "style": "Normal"
+    },
+    {
+      "para_index": 246,
+      "text": "Kebutuhan Fungsional",
+      "style": "Normal"
+    },
+    {
+      "para_index": 277,
+      "text": "Lapisan",
+      "style": "Normal"
+    },
+    {
+      "para_index": 278,
+      "text": "Komponen",
+      "style": "Normal"
+    },
+    {
+      "para_index": 279,
+      "text": "Tanggung Jawab",
+      "style": "Normal"
+    },
+    {
+      "para_index": 295,
+      "text": "Entitas",
+      "style": "Normal"
+    }
+  ],
+  "examples": {
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "LAPORAN PROYEK / ARTIKEL JURNAL FORMAT IMRAD",
+        "style": "Normal"
+      },
+      {
+        "para_index": 2,
+        "run_text": "(Studi Kasus: Pengembangan Aplikasi Pelaporan Jalan Rusak Berbasis Web dengan No",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "run_text": "RANCANG BANGUN APLIKASI PELAPORAN JALAN RUSAK BERBASIS WEB MENGGUNAKAN NODE.JS D",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "run_text": "(Design and Development of a Web-Based Road Damage Reporting Application Using N",
+        "style": "Normal"
+      },
+      {
+        "para_index": 7,
+        "run_text": "[NAMA PENULIS / MAHASISWA]\u00b9, [NAMA PEMBIMBING / CO-AUTHOR]\u00b2",
+        "style": "Normal"
+      }
+    ],
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 11,
+        "text": "Pelaporan kerusakan jalan membutuhkan alur informasi yang cepat, lengkap, dan dapat ditelusuri. Proyek ini bertujuan mer",
+        "style": "Normal"
+      },
+      {
+        "para_index": 15,
+        "text": "Road-damage reporting requires a fast, complete, and traceable information flow. This project designs and develops FixMy",
+        "style": "Normal"
+      },
+      {
+        "para_index": 18,
+        "text": "FixMyRoad merupakan prototipe layanan digital untuk mempertemukan tiga pihak yang terlibat dalam penanganan kerusakan ja",
+        "style": "Normal"
+      },
+      {
+        "para_index": 19,
+        "text": "Ruang lingkup laporan ini berfokus pada perangkat lunak yang tersedia di repositori proyek. Klaim hasil dibatasi pada fi",
+        "style": "Normal"
+      },
+      {
+        "para_index": 23,
+        "text": "Jalan merupakan prasarana penting bagi pergerakan manusia dan barang. Kerusakan berupa lubang, retak, amblas, atau kerus",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}
